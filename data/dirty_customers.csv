@@ -1,0 +1,501 @@
+external_id,email,company_name,tier,sla_hours
+CUST-0001,user1@acme.com,Northstar Labs,enterprise,4
+CUST-0002,user2@northstar.io,Vertex Logistics,enterprise,4
+CUST-0003,user3@acme.com,BluePeak Systems,free,72
+CUST-0004,USER4@ACME.COM,Pioneer Capital,Enterprise,4
+CUST-0005,user5@acme.com,Redwood Health,enterprise,4
+CUST-0006,user6@northstar.io,Northstar Labs,free,72
+CUST-0007,user7@acme.com,Pioneer Capital,free,72
+CUST-0008,user8@summit.example,Summit Analytics,enterprise,4
+CUST-0009,user9@bluepeak.net,Atlas Manufacturing,free,72
+CUST-0010,  User10@Summit.Example,BluePeak Systems,Free,72
+CUST-0011,  User11@Northstar.Io,Vertex Logistics,pro ,24
+CUST-0012,user12@acme.com,Harbor Consulting,free,72
+CUST-0013,user13@acme.com,Redwood Health,free,72
+CUST-0014,user14@bluepeak.net,Harbor Consulting,pro,24
+CUST-0015,user15@acme.com,Atlas Manufacturing,free,72
+CUST-0016,user16@bluepeak.net,Northstar Labs,pro,24
+CUST-0017,user17@bluepeak.net,Cobalt Networks,enterprise,4
+CUST-0018,user18@acme.com,Summit Analytics,enterprise,4
+CUST-0019,user19@bluepeak.net,Summit Analytics,free,72
+CUST-0020,user20@acme.com,Summit Analytics,free,72
+CUST-0021,user21@summit.example,Vertex Logistics,pro,24
+CUST-0022,user22@northstar.io ,Harbor Consulting,  ENTERPRISE ,4
+CUST-0023,user23@northstar.io,Harbor Consulting,pro,24
+CUST-0024,user24@acme.com,Vertex Logistics,enterprise,4
+CUST-0025,user25@northstar.io,BluePeak Systems,enterprise,4
+CUST-0026,user26@summit.example,Atlas Manufacturing,free,72
+CUST-0027,user27@northstar.io,Pioneer Capital,pro,24
+CUST-0028,user28@acme.com,Harbor Consulting,enterprise,4
+CUST-0029,user29@bluepeak.net,Acme Industries,free,72
+CUST-0030,user30@acme.com,Vertex Logistics,pro,24
+CUST-0031,user31@bluepeak.net,Cobalt Networks,free,72
+CUST-0032,user32@summit.example,Atlas Manufacturing,free,72
+CUST-0033,user33@northstar.io,Atlas Manufacturing,enterprise,4
+CUST-0034,user34@northstar.io,BluePeak Systems,pro,24
+CUST-0035,user35@bluepeak.net,Pioneer Capital,enterprise,4
+CUST-0036,user36@summit.example,Cobalt Networks,enterprise,4
+CUST-0037,  User37@Bluepeak.Net,Redwood Health,Enterprise,4
+CUST-0038,user38@summit.example,BluePeak Systems,free,72
+CUST-0039,user39@acme.com,Acme Industries,free,72
+CUST-0040,  USER40@SUMMIT.EXAMPLE ,BluePeak Systems,Free,72
+CUST-0041,user41@summit.example,Northstar Labs,enterprise,4
+CUST-0042,user42@summit.example,Cobalt Networks,pro,24
+CUST-0043,user43@acme.com,Vertex Logistics,enterprise,4
+CUST-0044,user44@bluepeak.net,Northstar Labs,enterprise,4
+CUST-0045,user45@acme.com,Harbor Consulting,enterprise,4
+CUST-0046,user46@northstar.io,Redwood Health,pro,24
+CUST-0047,user47@bluepeak.net,Acme Industries,pro,24
+CUST-0048,user48@acme.com,BluePeak Systems,enterprise,4
+CUST-0049,user49@northstar.io,Vertex Logistics,enterprise,4
+CUST-0050,user50@northstar.io,Harbor Consulting,free,72
+CUST-0051,user51@acme.com,Pioneer Capital,enterprise,4
+CUST-0052,user52@summit.example,Harbor Consulting,enterprise,4
+CUST-0053,user53@bluepeak.net,Northstar Labs,free,72
+CUST-0054,user54@acme.com,Summit Analytics,pro,24
+CUST-0055,user55@acme.com,Cobalt Networks,free,72
+CUST-0056,user56@acme.com,Atlas Manufacturing,free,72
+CUST-0057,user57@northstar.io,BluePeak Systems,enterprise,4
+CUST-0058,user58@northstar.io,Atlas Manufacturing,enterprise,4
+CUST-0059,USER59@SUMMIT.EXAMPLE,Pioneer Capital,Pro,24
+CUST-0060,user60@northstar.io,Pioneer Capital,free,72
+CUST-0061,user61@summit.example,Vertex Logistics,enterprise,4
+CUST-0062,  User62@Summit.Example,Harbor Consulting,  ENTERPRISE ,4
+CUST-0063,user63@acme.com,Atlas Manufacturing,enterprise,4
+CUST-0064,user64@acme.com,Summit Analytics,free,72
+CUST-0065,user65@northstar.io,Acme Industries,pro,24
+CUST-0066,user66@acme.com,Summit Analytics,enterprise,4
+CUST-0067,user67@northstar.io ,Acme Industries,  FREE ,72
+CUST-0068,user68@bluepeak.net,Acme Industries,free,72
+CUST-0069,user69@northstar.io,Pioneer Capital,free,72
+CUST-0070,user70@northstar.io,Atlas Manufacturing,pro,24
+CUST-0071,user71@summit.example,BluePeak Systems,enterprise,4
+CUST-0072,user72@summit.example,Atlas Manufacturing,free,72
+CUST-0073,user73@acme.com,Northstar Labs,free,72
+CUST-0074,user74@bluepeak.net,Redwood Health,enterprise,4
+CUST-0075,user75@summit.example,Redwood Health,pro,24
+CUST-0076,user76@acme.com,Acme Industries,enterprise,4
+CUST-0077,user77@bluepeak.net,Redwood Health,free,72
+CUST-0078,user78@northstar.io,Summit Analytics,free,72
+CUST-0079,user79@summit.example,Pioneer Capital,free,72
+CUST-0080,user80@northstar.io,Redwood Health,free,72
+CUST-0081,user81@northstar.io,Atlas Manufacturing,pro,24
+CUST-0082,user82@acme.com,Atlas Manufacturing,free,72
+CUST-0083,user83@acme.com,Pioneer Capital,free,72
+CUST-0084,user84@northstar.io,Summit Analytics,free,72
+CUST-0085,user85@summit.example,Atlas Manufacturing,pro,24
+CUST-0086,user86@acme.com,Redwood Health,free,72
+CUST-0087,user87@acme.com,Redwood Health,free,72
+CUST-0088,  User88@Summit.Example,Vertex Logistics,  PRO ,24
+CUST-0089,user89@summit.example,Redwood Health,pro,24
+CUST-0090,user90@bluepeak.net ,Summit Analytics,  FREE ,72
+CUST-0091,user91@acme.com,Acme Industries,free,72
+CUST-0092,user92@acme.com,Harbor Consulting,enterprise,4
+CUST-0093,user93@summit.example,Cobalt Networks,free,72
+CUST-0094,user94@northstar.io,Pioneer Capital,enterprise,4
+CUST-0095,user95@acme.com,Pioneer Capital,free,72
+CUST-0096,user96@acme.com,Northstar Labs,free,72
+CUST-0097,user97@summit.example,Summit Analytics,enterprise,4
+CUST-0098,user98@northstar.io,Cobalt Networks,free,72
+CUST-0099,user99@acme.com,Cobalt Networks,enterprise,4
+CUST-0100,user100@summit.example,Northstar Labs,enterprise,4
+CUST-0101,user101@bluepeak.net,Cobalt Networks,enterprise,4
+CUST-0102,user102@bluepeak.net,Summit Analytics,pro,24
+CUST-0103,user103@summit.example,Vertex Logistics,free,72
+CUST-0104,user104@summit.example,Vertex Logistics,free,72
+CUST-0105,user105@acme.com,Northstar Labs,pro,24
+CUST-0106,user106@acme.com,Cobalt Networks,pro,24
+CUST-0107,user107@northstar.io,Pioneer Capital,free,72
+CUST-0108,user108@northstar.io,Vertex Logistics,enterprise,4
+CUST-0109,user109@northstar.io,Northstar Labs,pro,24
+CUST-0110,user110@northstar.io,Vertex Logistics,pro,24
+CUST-0111,user111@bluepeak.net,Pioneer Capital,pro,24
+CUST-0112,user112@acme.com,Pioneer Capital,enterprise,4
+CUST-0113,user113@bluepeak.net,Pioneer Capital,enterprise,4
+CUST-0114,user114@northstar.io,Northstar Labs,enterprise,4
+CUST-0115,user115@acme.com,Northstar Labs,pro,24
+CUST-0116,user116@northstar.io,Pioneer Capital,enterprise,4
+CUST-0117,user117@northstar.io,Vertex Logistics,pro,24
+CUST-0118,user118@northstar.io ,Harbor Consulting,enterprise ,4
+CUST-0119,user119@summit.example,Vertex Logistics,enterprise,4
+CUST-0120,user120@acme.com,Acme Industries,pro,24
+CUST-0121,user121@bluepeak.net,Redwood Health,enterprise,4
+CUST-0122,user122@bluepeak.net,Acme Industries,free,72
+CUST-0123,user123@northstar.io,Vertex Logistics,free,72
+CUST-0124,user124@summit.example,Atlas Manufacturing,enterprise,4
+CUST-0125,user125@acme.com,Acme Industries,enterprise,4
+CUST-0126,user126@acme.com,BluePeak Systems,free,72
+CUST-0127,user127@northstar.io,Cobalt Networks,pro,24
+CUST-0128,user128@acme.com,BluePeak Systems,pro,24
+CUST-0129,user129@acme.com,Harbor Consulting,pro,24
+CUST-0130,user130@northstar.io,Summit Analytics,pro,24
+CUST-0131,user131@bluepeak.net,Northstar Labs,enterprise,4
+CUST-0132,user132@northstar.io,Redwood Health,enterprise,4
+CUST-0133,user133@northstar.io,BluePeak Systems,free,72
+CUST-0134,user134@northstar.io,Acme Industries,pro,24
+CUST-0135,user135@summit.example,Harbor Consulting,enterprise,4
+CUST-0136,user136@bluepeak.net,Summit Analytics,enterprise,4
+CUST-0137,user137@summit.example,Northstar Labs,free,72
+CUST-0138,user138@northstar.io,Atlas Manufacturing,free,72
+CUST-0139,user139@bluepeak.net,Atlas Manufacturing,free,72
+CUST-0140,user140@northstar.io,Summit Analytics,pro,24
+CUST-0141,user141@summit.example,Summit Analytics,free,72
+CUST-0142,user142@acme.com,Vertex Logistics,pro,24
+CUST-0143,user143@summit.example,Harbor Consulting,pro,24
+CUST-0144,user144@bluepeak.net,Pioneer Capital,enterprise,4
+CUST-0145,user145@bluepeak.net,Northstar Labs,free,72
+CUST-0146,user146@bluepeak.net,Cobalt Networks,free,72
+CUST-0147,user147@summit.example,Northstar Labs,free,72
+CUST-0148,user148@summit.example,Harbor Consulting,pro,24
+CUST-0149,  User149@Acme.Com,Pioneer Capital,enterprise ,4
+CUST-0150,user150@northstar.io,Cobalt Networks,pro,24
+CUST-0151,user151@summit.example,Acme Industries,pro,24
+CUST-0152,user152@northstar.io,Pioneer Capital,free,72
+CUST-0153,user153@acme.com,Redwood Health,pro,24
+CUST-0154,user154@bluepeak.net,Harbor Consulting,enterprise,4
+CUST-0155,user155@bluepeak.net,Northstar Labs,enterprise,4
+CUST-0156,user156@summit.example,Vertex Logistics,enterprise,4
+CUST-0157,user157@bluepeak.net,Redwood Health,pro,24
+CUST-0158,user158@northstar.io,BluePeak Systems,enterprise,4
+CUST-0159,user159@northstar.io,Redwood Health,pro,24
+CUST-0160,user160@bluepeak.net,Cobalt Networks,enterprise,4
+CUST-0161,  USER161@ACME.COM ,Pioneer Capital,Pro,24
+CUST-0162,user162@northstar.io,Vertex Logistics,pro,24
+CUST-0163,user163@bluepeak.net,Cobalt Networks,pro,24
+CUST-0164,user164@summit.example,Atlas Manufacturing,pro,24
+CUST-0165,user165@summit.example,Summit Analytics,enterprise,4
+CUST-0166,user166@acme.com,BluePeak Systems,enterprise,4
+CUST-0167,USER167@BLUEPEAK.NET,Pioneer Capital,  PRO ,24
+CUST-0168,user168@bluepeak.net ,Summit Analytics,  FREE ,72
+CUST-0169,user169@northstar.io,Summit Analytics,free,72
+CUST-0170,user170@northstar.io,Acme Industries,free,72
+CUST-0171,user171@acme.com,Cobalt Networks,pro,24
+CUST-0172,user172@northstar.io,Redwood Health,pro,24
+CUST-0173,user173@summit.example,Redwood Health,enterprise,4
+CUST-0174,user174@northstar.io,Summit Analytics,pro,24
+CUST-0175,user175@acme.com,Acme Industries,enterprise,4
+CUST-0176,user176@northstar.io,Summit Analytics,pro,24
+CUST-0177,user177@summit.example,Pioneer Capital,enterprise,4
+CUST-0178,user178@northstar.io,Pioneer Capital,free,72
+CUST-0179,user179@northstar.io,Atlas Manufacturing,free,72
+CUST-0180,user180@bluepeak.net,Pioneer Capital,pro,24
+CUST-0181,user181@summit.example,Cobalt Networks,pro,24
+CUST-0182,  USER182@NORTHSTAR.IO ,Atlas Manufacturing,  ENTERPRISE ,4
+CUST-0183,user183@summit.example,Atlas Manufacturing,enterprise,4
+CUST-0184,user184@bluepeak.net,Summit Analytics,pro,24
+CUST-0185,user185@northstar.io,Atlas Manufacturing,enterprise,4
+CUST-0186,user186@acme.com,Atlas Manufacturing,pro,24
+CUST-0187,user187@northstar.io,Vertex Logistics,enterprise,4
+CUST-0188,user188@bluepeak.net,Harbor Consulting,pro,24
+CUST-0189,user189@northstar.io,Northstar Labs,enterprise,4
+CUST-0190,user190@summit.example,Summit Analytics,free,72
+CUST-0191,user191@northstar.io,BluePeak Systems,enterprise,4
+CUST-0192,user192@summit.example,Redwood Health,free,72
+CUST-0193,user193@summit.example,Pioneer Capital,pro,24
+CUST-0194,user194@northstar.io,Acme Industries,pro,24
+CUST-0195,  USER195@ACME.COM ,Redwood Health,pro ,24
+CUST-0196,user196@summit.example,Redwood Health,enterprise,4
+CUST-0197,user197@bluepeak.net,Harbor Consulting,free,72
+CUST-0198,user198@northstar.io,Redwood Health,pro,24
+CUST-0199,user199@bluepeak.net,Summit Analytics,pro,24
+CUST-0200,user200@acme.com,Atlas Manufacturing,pro,24
+CUST-0201,user201@summit.example,Harbor Consulting,pro,24
+CUST-0202,user202@summit.example,BluePeak Systems,enterprise,4
+CUST-0203,user203@acme.com,Cobalt Networks,free,72
+CUST-0204,  User204@Acme.Com,Cobalt Networks,pro ,24
+CUST-0205,user205@northstar.io,Redwood Health,free,72
+CUST-0206,user206@acme.com,BluePeak Systems,pro,24
+CUST-0207,user207@bluepeak.net,Redwood Health,pro,24
+CUST-0208,  USER208@BLUEPEAK.NET ,Atlas Manufacturing,free ,72
+CUST-0209,user209@bluepeak.net,Redwood Health,pro,24
+CUST-0210,user210@acme.com,Vertex Logistics,pro,24
+CUST-0211,user211@acme.com,Acme Industries,pro,24
+CUST-0212,user212@acme.com,Summit Analytics,pro,24
+CUST-0213,user213@acme.com,Acme Industries,enterprise,4
+CUST-0214,  USER214@ACME.COM ,Summit Analytics,Free,72
+CUST-0215,user215@northstar.io,BluePeak Systems,enterprise,4
+CUST-0216,user216@acme.com,Atlas Manufacturing,free,72
+CUST-0217,user217@summit.example,Summit Analytics,enterprise,4
+CUST-0218,user218@bluepeak.net,Vertex Logistics,enterprise,4
+CUST-0219,user219@acme.com,Cobalt Networks,free,72
+CUST-0220,  USER220@ACME.COM ,Vertex Logistics,  FREE ,72
+CUST-0221,user221@bluepeak.net ,Acme Industries,enterprise ,4
+CUST-0222,user222@summit.example,Redwood Health,enterprise,4
+CUST-0223,user223@acme.com,Summit Analytics,enterprise,4
+CUST-0224,  User224@Acme.Com,Summit Analytics,  ENTERPRISE ,4
+CUST-0225,user225@acme.com,Vertex Logistics,enterprise,4
+CUST-0226,user226@bluepeak.net,Acme Industries,enterprise,4
+CUST-0227,user227@bluepeak.net,Redwood Health,enterprise,4
+CUST-0228,user228@bluepeak.net,Pioneer Capital,free,72
+CUST-0229,user229@summit.example,Redwood Health,free,72
+CUST-0230,user230@bluepeak.net,Redwood Health,free,72
+CUST-0231,user231@northstar.io,Atlas Manufacturing,enterprise,4
+CUST-0232,user232@bluepeak.net,BluePeak Systems,pro,24
+CUST-0233,user233@summit.example,Pioneer Capital,enterprise,4
+CUST-0234,user234@bluepeak.net,Redwood Health,pro,24
+CUST-0235,user235@acme.com,Summit Analytics,pro,24
+CUST-0236,user236@northstar.io ,Atlas Manufacturing,Pro,24
+CUST-0237,user237@summit.example,Cobalt Networks,pro,24
+CUST-0238,user238@summit.example,Acme Industries,pro,24
+CUST-0239,user239@summit.example,BluePeak Systems,pro,24
+CUST-0240,user240@bluepeak.net,Harbor Consulting,free,72
+CUST-0241,user241@bluepeak.net,Vertex Logistics,pro,24
+CUST-0242,user242@northstar.io,Acme Industries,enterprise,4
+CUST-0243,user243@summit.example,Summit Analytics,free,72
+CUST-0244,user244@northstar.io,Pioneer Capital,pro,24
+CUST-0245,user245@summit.example,Atlas Manufacturing,enterprise,4
+CUST-0246,user246@acme.com,Acme Industries,pro,24
+CUST-0247,user247@summit.example,Summit Analytics,pro,24
+CUST-0248,user248@bluepeak.net,Summit Analytics,enterprise,4
+CUST-0249,user249@bluepeak.net,Cobalt Networks,enterprise,4
+CUST-0250,user250@bluepeak.net,Pioneer Capital,pro,24
+CUST-0251,user251@bluepeak.net,Pioneer Capital,pro,24
+CUST-0252,user252@bluepeak.net,Atlas Manufacturing,pro,24
+CUST-0253,user253@northstar.io,Vertex Logistics,pro,24
+CUST-0254,user254@bluepeak.net,Summit Analytics,free,72
+CUST-0255,  User255@Northstar.Io,Pioneer Capital,free ,72
+CUST-0256,user256@summit.example,Summit Analytics,free,72
+CUST-0257,USER257@BLUEPEAK.NET,Cobalt Networks,  PRO ,24
+CUST-0258,user258@bluepeak.net,Summit Analytics,free,72
+CUST-0259,user259@northstar.io,Harbor Consulting,free,72
+CUST-0260,user260@northstar.io,Acme Industries,pro,24
+CUST-0261,user261@acme.com,Acme Industries,pro,24
+CUST-0262,user262@northstar.io,Vertex Logistics,enterprise,4
+CUST-0263,user263@acme.com,Atlas Manufacturing,enterprise,4
+CUST-0264,user264@bluepeak.net,Cobalt Networks,free,72
+CUST-0265,user265@summit.example,Atlas Manufacturing,pro,24
+CUST-0266,user266@acme.com,BluePeak Systems,pro,24
+CUST-0267,user267@acme.com,Atlas Manufacturing,pro,24
+CUST-0268,user268@summit.example,Redwood Health,free,72
+CUST-0269,user269@acme.com,Cobalt Networks,free,72
+CUST-0270,user270@bluepeak.net,BluePeak Systems,free,72
+CUST-0271,user271@acme.com,Summit Analytics,free,72
+CUST-0272,user272@northstar.io,Redwood Health,enterprise,4
+CUST-0273,  USER273@SUMMIT.EXAMPLE ,Redwood Health,enterprise ,4
+CUST-0274,user274@summit.example,Vertex Logistics,pro,24
+CUST-0275,user275@acme.com,Cobalt Networks,pro,24
+CUST-0276,user276@northstar.io,Northstar Labs,enterprise,4
+CUST-0277,user277@bluepeak.net,Summit Analytics,enterprise,4
+CUST-0278,user278@northstar.io,Northstar Labs,enterprise,4
+CUST-0279,user279@acme.com,BluePeak Systems,free,72
+CUST-0280,user280@summit.example,Acme Industries,free,72
+CUST-0281,user281@summit.example,Cobalt Networks,pro,24
+CUST-0282,user282@northstar.io,Acme Industries,pro,24
+CUST-0283,user283@summit.example,Vertex Logistics,pro,24
+CUST-0284,user284@bluepeak.net,Summit Analytics,free,72
+CUST-0285,user285@northstar.io,Cobalt Networks,enterprise,4
+CUST-0286,user286@northstar.io,Northstar Labs,pro,24
+CUST-0287,  USER287@BLUEPEAK.NET ,BluePeak Systems,  ENTERPRISE ,4
+CUST-0288,user288@acme.com,Northstar Labs,free,72
+CUST-0289,user289@bluepeak.net,Vertex Logistics,free,72
+CUST-0290,user290@summit.example,Northstar Labs,pro,24
+CUST-0291,user291@summit.example,Vertex Logistics,enterprise,4
+CUST-0292,user292@summit.example,Pioneer Capital,pro,24
+CUST-0293,user293@acme.com,Northstar Labs,pro,24
+CUST-0294,user294@bluepeak.net ,Harbor Consulting,Pro,24
+CUST-0295,  User295@Northstar.Io,Northstar Labs,Free,72
+CUST-0296,user296@acme.com,Cobalt Networks,enterprise,4
+CUST-0297,user297@acme.com,Vertex Logistics,enterprise,4
+CUST-0298,user298@summit.example,Atlas Manufacturing,free,72
+CUST-0299,user299@summit.example,BluePeak Systems,pro,24
+CUST-0300,user300@acme.com,Atlas Manufacturing,enterprise,4
+CUST-0301,user301@summit.example,Harbor Consulting,pro,24
+CUST-0302,user302@acme.com,Harbor Consulting,pro,24
+CUST-0303,user303@summit.example,Harbor Consulting,free,72
+CUST-0304,user304@bluepeak.net,Atlas Manufacturing,enterprise,4
+CUST-0305,user305@acme.com,Redwood Health,enterprise,4
+CUST-0306,user306@bluepeak.net,Northstar Labs,pro,24
+CUST-0307,user307@acme.com,Harbor Consulting,pro,24
+CUST-0308,user308@acme.com,Pioneer Capital,pro,24
+CUST-0309,user309@summit.example,Pioneer Capital,enterprise,4
+CUST-0310,user310@northstar.io,Acme Industries,pro,24
+CUST-0311,user311@summit.example,Harbor Consulting,enterprise,4
+CUST-0312,user312@acme.com,Atlas Manufacturing,enterprise,4
+CUST-0313,user313@northstar.io,Vertex Logistics,free,72
+CUST-0314,user314@summit.example,Atlas Manufacturing,pro,24
+CUST-0315,user315@northstar.io,Acme Industries,free,72
+CUST-0316,user316@bluepeak.net,BluePeak Systems,enterprise,4
+CUST-0317,user317@summit.example,Acme Industries,enterprise,4
+CUST-0318,user318@acme.com,Summit Analytics,free,72
+CUST-0319,user319@northstar.io,Northstar Labs,pro,24
+CUST-0320,user320@bluepeak.net,Vertex Logistics,pro,24
+CUST-0321,user321@summit.example,Atlas Manufacturing,pro,24
+CUST-0322,user322@northstar.io,Atlas Manufacturing,free,72
+CUST-0323,user323@northstar.io,Summit Analytics,pro,24
+CUST-0324,user324@summit.example,Vertex Logistics,free,72
+CUST-0325,user325@bluepeak.net,Pioneer Capital,pro,24
+CUST-0326,user326@bluepeak.net,Vertex Logistics,free,72
+CUST-0327,user327@summit.example,Cobalt Networks,enterprise,4
+CUST-0328,  User328@Summit.Example,Atlas Manufacturing,Free,72
+CUST-0329,user329@summit.example,Harbor Consulting,pro,24
+CUST-0330,user330@northstar.io,Harbor Consulting,pro,24
+CUST-0331,user331@summit.example,Summit Analytics,enterprise,4
+CUST-0332,user332@acme.com,Redwood Health,free,72
+CUST-0333,user333@summit.example,Atlas Manufacturing,pro,24
+CUST-0334,user334@summit.example,BluePeak Systems,pro,24
+CUST-0335,user335@bluepeak.net,BluePeak Systems,free,72
+CUST-0336,user336@acme.com,Atlas Manufacturing,free,72
+CUST-0337,user337@acme.com,Atlas Manufacturing,enterprise,4
+CUST-0338,user338@summit.example,BluePeak Systems,enterprise,4
+CUST-0339,user339@acme.com,BluePeak Systems,enterprise,4
+CUST-0340,user340@bluepeak.net,Vertex Logistics,pro,24
+CUST-0341,user341@acme.com,Redwood Health,enterprise,4
+CUST-0342,user342@summit.example,Pioneer Capital,pro,24
+CUST-0343,USER343@ACME.COM,Atlas Manufacturing,pro ,24
+CUST-0344,user344@northstar.io,Northstar Labs,enterprise,4
+CUST-0345,user345@northstar.io,Vertex Logistics,enterprise,4
+CUST-0346,user346@summit.example,Northstar Labs,enterprise,4
+CUST-0347,user347@summit.example,Northstar Labs,free,72
+CUST-0348,user348@acme.com,Vertex Logistics,free,72
+CUST-0349,user349@acme.com,Harbor Consulting,free,72
+CUST-0350,user350@bluepeak.net,Harbor Consulting,pro,24
+CUST-0351,user351@northstar.io,BluePeak Systems,pro,24
+CUST-0352,user352@northstar.io,Redwood Health,enterprise,4
+CUST-0353,user353@acme.com,BluePeak Systems,free,72
+CUST-0354,user354@northstar.io,Redwood Health,enterprise,4
+CUST-0355,user355@northstar.io,Cobalt Networks,pro,24
+CUST-0356,user356@bluepeak.net,Atlas Manufacturing,free,72
+CUST-0357,user357@acme.com,Vertex Logistics,pro,24
+CUST-0358,user358@northstar.io,Vertex Logistics,pro,24
+CUST-0359,user359@bluepeak.net,Atlas Manufacturing,free,72
+CUST-0360,user360@summit.example,Vertex Logistics,enterprise,4
+CUST-0361,USER361@SUMMIT.EXAMPLE,Vertex Logistics,Enterprise,4
+CUST-0362,user362@summit.example,Summit Analytics,pro,24
+CUST-0363,user363@northstar.io,Northstar Labs,pro,24
+CUST-0364,  USER364@BLUEPEAK.NET ,Cobalt Networks,pro ,24
+CUST-0365,user365@bluepeak.net,Vertex Logistics,enterprise,4
+CUST-0366,user366@bluepeak.net,Redwood Health,free,72
+CUST-0367,user367@acme.com,Cobalt Networks,free,72
+CUST-0368,user368@bluepeak.net,Atlas Manufacturing,enterprise,4
+CUST-0369,user369@bluepeak.net,Cobalt Networks,free,72
+CUST-0370,user370@bluepeak.net,Summit Analytics,free,72
+CUST-0371,user371@acme.com,BluePeak Systems,enterprise,4
+CUST-0372,user372@bluepeak.net,Acme Industries,enterprise,4
+CUST-0373,user373@bluepeak.net,Acme Industries,pro,24
+CUST-0374,user374@acme.com,BluePeak Systems,enterprise,4
+CUST-0375,user375@summit.example,Harbor Consulting,pro,24
+CUST-0376,user376@northstar.io,Summit Analytics,free,72
+CUST-0377,user377@bluepeak.net,Harbor Consulting,enterprise,4
+CUST-0378,user378@summit.example,Vertex Logistics,free,72
+CUST-0379,user379@acme.com,Harbor Consulting,pro,24
+CUST-0380,user380@northstar.io ,Northstar Labs,pro ,24
+CUST-0381,user381@bluepeak.net,Redwood Health,free,72
+CUST-0382,user382@acme.com,Redwood Health,free,72
+CUST-0383,  USER383@ACME.COM ,Pioneer Capital,Pro,24
+CUST-0384,user384@bluepeak.net,Harbor Consulting,pro,24
+CUST-0385,user385@bluepeak.net,Redwood Health,enterprise,4
+CUST-0386,user386@summit.example,Summit Analytics,free,72
+CUST-0387,user387@bluepeak.net,Cobalt Networks,free,72
+CUST-0388,user388@acme.com,Summit Analytics,enterprise,4
+CUST-0389,user389@bluepeak.net,Atlas Manufacturing,enterprise,4
+CUST-0390,user390@acme.com,Redwood Health,enterprise,4
+CUST-0391,user391@acme.com,Acme Industries,free,72
+CUST-0392,user392@acme.com,Atlas Manufacturing,pro,24
+CUST-0393,user393@northstar.io,Summit Analytics,free,72
+CUST-0394,user394@bluepeak.net,Atlas Manufacturing,pro,24
+CUST-0395,user395@summit.example,Pioneer Capital,enterprise,4
+CUST-0396,user396@summit.example,BluePeak Systems,enterprise,4
+CUST-0397,user397@summit.example,Northstar Labs,enterprise,4
+CUST-0398,user398@bluepeak.net,Redwood Health,enterprise,4
+CUST-0399,user399@northstar.io,Harbor Consulting,free,72
+CUST-0400,user400@northstar.io,Atlas Manufacturing,pro,24
+CUST-0401,user401@bluepeak.net,Northstar Labs,pro,24
+CUST-0402,user402@acme.com,Harbor Consulting,enterprise,4
+CUST-0403,user403@northstar.io,Vertex Logistics,pro,24
+CUST-0404,user404@acme.com,Atlas Manufacturing,free,72
+CUST-0405,user405@acme.com,Summit Analytics,enterprise,4
+CUST-0406,user406@northstar.io,Harbor Consulting,free,72
+CUST-0407,user407@northstar.io,Cobalt Networks,free,72
+CUST-0408,user408@northstar.io,Pioneer Capital,free,72
+CUST-0409,user409@northstar.io,Summit Analytics,enterprise,4
+CUST-0410,user410@acme.com,BluePeak Systems,pro,24
+CUST-0411,user411@northstar.io ,BluePeak Systems,pro ,24
+CUST-0412,user412@northstar.io,Vertex Logistics,enterprise,4
+CUST-0413,USER413@NORTHSTAR.IO,Acme Industries,free ,72
+CUST-0414,user414@northstar.io,Harbor Consulting,free,72
+CUST-0415,user415@acme.com,Harbor Consulting,enterprise,4
+CUST-0416,user416@acme.com,Vertex Logistics,free,72
+CUST-0417,user417@acme.com,Redwood Health,free,72
+CUST-0418,user418@summit.example,Northstar Labs,enterprise,4
+CUST-0419,user419@acme.com,Harbor Consulting,pro,24
+CUST-0420,user420@northstar.io,Pioneer Capital,pro,24
+CUST-0421,user421@bluepeak.net,Acme Industries,enterprise,4
+CUST-0422,user422@acme.com,Acme Industries,pro,24
+CUST-0423,user423@summit.example,Redwood Health,pro,24
+CUST-0424,user424@summit.example,Northstar Labs,enterprise,4
+CUST-0425,user425@acme.com,Atlas Manufacturing,enterprise,4
+CUST-0426,user426@northstar.io,Harbor Consulting,free,72
+CUST-0427,user427@bluepeak.net ,BluePeak Systems,  FREE ,72
+CUST-0428,user428@bluepeak.net,Cobalt Networks,enterprise,4
+CUST-0429,user429@bluepeak.net,Cobalt Networks,pro,24
+CUST-0430,user430@summit.example,Pioneer Capital,pro,24
+CUST-0431,user431@northstar.io,Northstar Labs,free,72
+CUST-0432,user432@northstar.io,Atlas Manufacturing,pro,24
+CUST-0433,user433@summit.example,Harbor Consulting,pro,24
+CUST-0434,user434@acme.com,Redwood Health,pro,24
+CUST-0435,user435@bluepeak.net,Redwood Health,pro,24
+CUST-0436,user436@bluepeak.net,Vertex Logistics,enterprise,4
+CUST-0437,user437@acme.com,Atlas Manufacturing,free,72
+CUST-0438,user438@acme.com,Northstar Labs,free,72
+CUST-0439,user439@bluepeak.net,Northstar Labs,pro,24
+CUST-0440,user440@acme.com,Pioneer Capital,free,72
+CUST-INV-001,malformed-email,Broken Mail One,free,24
+,validuser@example.com,Missing ID Corp,pro,24
+,validuser4@example.com,Missing ID Group,pro,24
+CUST-INV-002,missing-at-sign.example.com,Broken Mail Two,pro,24
+CUST-INV-005,gold-tier@example.com,Unknown Tier One,gold,24
+CUST-INV-007,gold-tier3@example.com,Unknown Tier Three,GOLD,24
+CUST-INV-006,gold-tier2@example.com,Unknown Tier Two,gold,24
+CUST-INV-003,not-an-email,Broken Mail Three,enterprise,24
+,validuser2@example.com,Missing ID Systems,enterprise,24
+CUST-INV-009,bad-sla-zero@example.com,Bad SLA Zero,pro,0
+,validuser3@example.com,Missing ID Labs,free,24
+CUST-INV-010,bad-sla-negative@example.com,Bad SLA Negative,enterprise,-4
+CUST-INV-011,bad-sla-text@example.com,Bad SLA Text,free,N/A
+CUST-INV-004,plainaddress,Broken Mail Four,free,24
+CUST-INV-008,gold-tier4@example.com,Unknown Tier Four,gold,24
+CUST-0456,user456@summit.example,Redwood Health,pro,24
+CUST-0457,user457@bluepeak.net,BluePeak Systems,pro,24
+CUST-0458,user458@acme.com,Harbor Consulting,pro,24
+CUST-0459,user459@northstar.io,BluePeak Systems,free,72
+CUST-0460,user460@acme.com,Acme Industries,enterprise,4
+CUST-0474,user324@summit.example,Conflict Tenant CUST-0474,pro,24
+CUST-0471,user307@acme.com,Conflict Tenant CUST-0471,pro,24
+CUST-0463,user463@northstar.io,Vertex Logistics,pro,24
+CUST-0464,user464@bluepeak.net,Northstar Labs,enterprise,4
+CUST-0465,user465@bluepeak.net,Northstar Labs,pro,24
+CUST-0475,user332@acme.com,Conflict Tenant CUST-0475,pro,24
+CUST-0467,user467@acme.com,Vertex Logistics,enterprise,4
+CUST-0473,user405@acme.com,Conflict Tenant CUST-0473,pro,24
+CUST-0469,user469@bluepeak.net,Summit Analytics,free,72
+CUST-0472,user27@northstar.io,Conflict Tenant CUST-0472,pro,24
+CUST-0172,user172@northstar.io,Redwood Health,enterprise,4
+CUST-0034,user34@northstar.io,BluePeak Systems,pro,24
+CUST-0169,user169@northstar.io,Summit Analytics,free,72
+CUST-0049,user49@northstar.io,Vertex Logistics,enterprise,4
+CUST-0286,user286@northstar.io,Northstar Labs,enterprise,4
+CUST-0348,user348@acme.com,Vertex Logistics,enterprise,4
+CUST-0198,user198@northstar.io,Redwood Health,enterprise,4
+CUST-0146,user146@bluepeak.net,Cobalt Networks,enterprise,4
+CUST-0130,user130@northstar.io,Summit Analytics,free,72
+CUST-0371,user371@acme.com,BluePeak Systems,enterprise,4
+CUST-0437,user437@acme.com,Atlas Manufacturing,enterprise,4
+CUST-0337,user337@acme.com,Atlas Manufacturing,pro,24
+CUST-0309,user309@summit.example,Pioneer Capital,enterprise,4
+CUST-0077,user77@bluepeak.net,Redwood Health,pro,24
+CUST-0171,user171@acme.com,Cobalt Networks,free,72
+CUST-0042,user42@summit.example,Cobalt Networks,pro,24
+CUST-0299,user299@summit.example,BluePeak Systems,pro,24
+CUST-0340,user340@bluepeak.net,Vertex Logistics,free,72
+CUST-0073,user73@acme.com,Northstar Labs,free,72
+CUST-0180,user180@bluepeak.net,Pioneer Capital,pro,24
+CUST-0159,user159@northstar.io,Redwood Health,pro,24
+CUST-0336,user336@acme.com,Atlas Manufacturing,free,72
+CUST-0358,user358@northstar.io,Vertex Logistics,free,72
+CUST-0201,user201@summit.example,Harbor Consulting,free,72
+CUST-0067,user67@northstar.io ,Acme Industries,free,72
+CUST-0305,user305@acme.com,Redwood Health,free,72
+CUST-0363,user363@northstar.io,Northstar Labs,pro,24
+CUST-0044,user44@bluepeak.net,Northstar Labs,free,72
+CUST-0287,  USER287@BLUEPEAK.NET ,BluePeak Systems,enterprise,4
+CUST-0193,user193@summit.example,Pioneer Capital,enterprise,4

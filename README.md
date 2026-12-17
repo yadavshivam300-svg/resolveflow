@@ -16,7 +16,7 @@ flowchart LR
 
 ## Build Roadmap
 - [x] **Phase 1:** Dockerized FastAPI + PostgreSQL 16 (`pgvector`), async connection pool, SQL schema migrations, `/health` readiness check
-- [ ] **Phase 2:** Messy CSV ETL (`Pydantic v2` + idempotent upserts) & SQL SLA analytics
+- [x] **Phase 2:** Messy CSV ETL (`Pydantic v2` + idempotent upserts) & SQL SLA analytics
 - [ ] **Phase 3:** HMAC-SHA256 webhook verification, idempotency deduplication, resilient CRM connector (`httpx` + `tenacity`)
 - [ ] **Phase 4:** Hybrid RAG (`tsvector` + `pgvector`), structured LLM triage & deterministic fallback
 - [ ] **Phase 5:** 25-case LLM eval harness, `structlog` tracing, GitHub Actions CI & cloud deployment

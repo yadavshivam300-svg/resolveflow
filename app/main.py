@@ -1,5 +1,6 @@
 from contextlib import asynccontextmanager
 from typing import Any
+from app.routers.customers import router as customers_router
 
 import structlog
 from fastapi import FastAPI, status
@@ -29,6 +30,7 @@ app = FastAPI(
     version="0.1.0",
     lifespan=lifespan,
 )
+app.include_router(customers_router)
 
 
 @app.get("/health", tags=["ops"])
