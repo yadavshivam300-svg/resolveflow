@@ -67,3 +67,24 @@ class TierSLASummary(BaseModel):
     max_sla_hours: int
     ticket_count: int
     sla_strictness_rank: int
+
+class TicketWebhookPayload(BaseModel):
+    model_config = ConfigDict(str_strip_whitespace=True)
+
+    external_ticket_id: str = Field(min_length=1, max_length=128)
+    customer_email: str
+    subject: str = Field(min_length=1, max_length=255)
+    body: str = Field(min_length=1, max_length=10000)
+    crm_order_id: str | None = Field(default=None, max_length=128)
+
+
+class TicketWebhookResponse(BaseModel):
+    ticket_id: int
+    idempotency_key: str
+    external_ticket_id: str
+    deduplicated: bool
+    customer_tier: str | None
+    crm_enrichment: dict[str, object]
+    severity: str
+    route_team: str
+    triage_mode: str    
