@@ -9,6 +9,9 @@ from fastapi.responses import JSONResponse
 from app.config import get_settings
 from app.db import close_db_pool, get_db_pool, init_db_pool
 
+from app.routers.mock_crm import router as mock_crm_router
+from app.routers.webhooks import router as webhooks_router
+
 logger = structlog.get_logger(__name__)
 
 
@@ -31,7 +34,8 @@ app = FastAPI(
     lifespan=lifespan,
 )
 app.include_router(customers_router)
-
+app.include_router(mock_crm_router)
+app.include_router(webhooks_router)
 
 @app.get("/health", tags=["ops"])
 async def health_check() -> JSONResponse:
