@@ -87,4 +87,7 @@ class TicketWebhookResponse(BaseModel):
     crm_enrichment: dict[str, object]
     severity: str
     route_team: str
-    triage_mode: str    
+    triage_mode: str
+    cited_runbook_id: str | None = None
+    confidence: float
+    draft_response: str    

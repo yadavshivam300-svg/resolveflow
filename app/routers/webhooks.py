@@ -5,9 +5,17 @@ from pydantic import ValidationError
 
 from app.config import get_settings
 from app.db import get_db_pool
+from app.routers.runbooks import get_embedding_provider
 from app.schemas import TicketWebhookPayload, TicketWebhookResponse
 from app.security import verify_hmac_signature
 from app.services.crm_client import CRMClient
+from app.services.rag import hybrid_search_runbooks
+from app.services.triage import (
+    GeminiLLMProvider,
+    LLMProvider,
+    MockLLMProvider,
+    run_guardrailed_triage,
+)
 
 logger = structlog.get_logger(__name__)
 router = APIRouter(tags=["webhooks"])
@@ -21,17 +29,6 @@ def get_crm_client() -> CRMClient:
         settings = get_settings()
         _crm_client = CRMClient(base_url=settings.crm_base_url)
     return _crm_client
-
-
-def _deterministic_triage(subject: str, body: str, tier: str | None) -> tuple[str, str, str]:
-    """Phase 3 deterministic fallback before Phase 4 adds Hybrid RAG + LLM."""
-    text = f"{subject} {body}".lower()
-    if any(k in text for k in ("outage", "down", "sso", "500")):
-        severity = "P1" if tier == "enterprise" else "P2"
-        return severity, "platform-sre", "Escalated to Platform SRE for immediate incident review."
-    if any(k in text for k in ("refund", "invoice", "billing", "charged")):
-        return "P3", "billing-ops", "Routed to Billing Ops to verify invoice and refund eligibility."
-    return "P3", "support-general", "Logged for standard support queue follow-up."
 
 
 @router.post("/webhooks/ticket", response_model=TicketWebhookResponse)
@@ -67,13 +64,14 @@ async def receive_ticket_webhook(
 
     pool = get_db_pool()
 
-    # 1. Fast-path idempotency check: avoid re-calling CRM on retries
+    # 1. Fast-path idempotency check: avoid re-calling CRM or LLM on retries
     async with pool.connection() as conn:
         async with conn.cursor() as cur:
             await cur.execute(
                 """
                 SELECT t.id, t.external_ticket_id, c.tier, t.crm_enrichment,
-                       t.severity, t.route_team, t.triage_mode
+                       t.severity, t.route_team, t.triage_mode,
+                       t.cited_runbook_id, t.confidence, t.draft_response
                 FROM tickets t
                 LEFT JOIN customers c ON c.id = t.customer_id
                 WHERE t.idempotency_key = %s
@@ -92,6 +90,9 @@ async def receive_ticket_webhook(
                     severity=existing[4],
                     route_team=existing[5],
                     triage_mode=existing[6],
+                    cited_runbook_id=existing[7],
+                    confidence=existing[8],
+                    draft_response=existing[9],
                 )
 
             # 2. Look up customer tier for SLA-aware triage
@@ -103,16 +104,33 @@ async def receive_ticket_webhook(
             customer_id = cust_row[0] if cust_row else None
             customer_tier = cust_row[1] if cust_row else None
 
-    # 3. Enrich with legacy CRM (never hold a DB connection open across external HTTP!)
+    # 3. Enrich with legacy CRM (DB connection closed before external HTTP)
     crm_enrichment: dict[str, object] = {}
     if payload.crm_order_id:
         crm_enrichment = await get_crm_client().fetch_order(payload.crm_order_id)
 
-    severity, route_team, draft_response = _deterministic_triage(
-        payload.subject, payload.body, customer_tier
+    # 4. Hybrid RAG retrieval + Guardrailed LLM triage
+    chunks = await hybrid_search_runbooks(
+        f"{payload.subject} {payload.body}",
+        get_embedding_provider(),
+        top_k=3,
     )
+    llm_provider: LLMProvider = (
+        GeminiLLMProvider(api_key=settings.gemini_api_key)
+        if settings.llm_provider == "gemini" and settings.gemini_api_key
+        else MockLLMProvider()
+    )
+    triage_result = await run_guardrailed_triage(
+        subject=payload.subject,
+        body=payload.body,
+        customer_tier=customer_tier,
+        chunks=chunks,
+        provider=llm_provider,
+        confidence_threshold=settings.triage_confidence_threshold,
+    )
+    decision = triage_result.decision
 
-    # 4. Race-safe insert using ON CONFLICT (idempotency_key) DO NOTHING
+    # 5. Race-safe insert using ON CONFLICT (idempotency_key) DO NOTHING
     async with pool.connection() as conn:
         async with conn.transaction():
             async with conn.cursor() as cur:
@@ -124,7 +142,7 @@ async def receive_ticket_webhook(
                         severity, route_team, draft_response,
                         cited_runbook_id, confidence, triage_mode
                     )
-                    VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, NULL, %s, 'fallback')
+                    VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
                     ON CONFLICT (idempotency_key) DO NOTHING
                     RETURNING id
                     """,
@@ -136,10 +154,12 @@ async def receive_ticket_webhook(
                         payload.body,
                         payload.crm_order_id,
                         Jsonb(crm_enrichment),
-                        severity,
-                        route_team,
-                        draft_response,
-                        0.6,
+                        decision.severity,
+                        decision.route_team,
+                        decision.draft_response,
+                        decision.cited_runbook_id,
+                        decision.confidence,
+                        triage_result.triage_mode,
                     ),
                 )
                 inserted_row = await cur.fetchone()
@@ -162,7 +182,10 @@ async def receive_ticket_webhook(
         deduplicated=deduplicated,
         customer_tier=customer_tier,
         crm_enrichment=crm_enrichment,
-        severity=severity,
-        route_team=route_team,
-        triage_mode="fallback",
+        severity=decision.severity,
+        route_team=decision.route_team,
+        triage_mode=triage_result.triage_mode,
+        cited_runbook_id=decision.cited_runbook_id,
+        confidence=decision.confidence,
+        draft_response=decision.draft_response,
     )
