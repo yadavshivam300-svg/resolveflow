@@ -8,6 +8,10 @@ class Settings(BaseSettings):
     database_url: str
     webhook_secret: str
     crm_base_url: str = "http://127.0.0.1:8000"
+    llm_provider: str = "mock"
+    embedding_provider: str = "mock"
+    gemini_api_key: str = ""
+    triage_confidence_threshold: float = 0.75
 
     model_config = SettingsConfigDict(
         env_file=".env",
